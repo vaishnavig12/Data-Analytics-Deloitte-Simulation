@@ -19,10 +19,7 @@ Daikibo, a manufacturing company with 4 factories, collected telemetry data from
 
 ### Dashboard Preview
 
-![Dashboard - All Factories](Tableau-Dashboard/Dashboard_Screenshot.png)
-*Top: Down Time per Factory | Bottom: Down Time per Device Type*
-
-![Dashboard - Filtered View](Tableau-Dashboard/daikibo-factory-seiko.png)
+![Dashboard - Filtered View](daikibo-factory-seiko.png)
 *Filtered view showing Seiko factory's device breakdown*
 
 ### Key Findings
@@ -60,7 +57,7 @@ Deloitte's Forensic Tech team analyzed employee compensation data and generated 
 | Daikibo Factory Seiko | VP | -19 | Unfair |
 | Daikibo Berlin | Operational Support | 0 | Fair |
 
-[View Full Excel File](Excel-Classification/Equality_Table_Final.xlsx)
+[View Full Excel File](Equality%20Table_updated.xlsx)
 
 ---
 
@@ -73,7 +70,7 @@ Deloitte's Forensic Tech team analyzed employee compensation data and generated 
 
 ## 📜 Certificate
 
-![Certificate](Certificate/completion_certificate_page-0001.jpg)
+![Certificate](completion_certificate.pdf)
 
 ---
 
@@ -86,7 +83,7 @@ Deloitte's Forensic Tech team analyzed employee compensation data and generated 
 ---
 
 ## 🔗 Connect with Me
-- **LinkedIn:** [linkedin.com/in/vaishnavi-garule](https://linkedin.com/in/vaishnavi-garule)
+- **LinkedIn:** [linkedin.com/in/vaishnavi-garule](https://www.linkedin.com/in/vaishnavi-garule)
 - **Email:** [your-email@gmail.com](mailto:your-email@gmail.com)
 
 ---
