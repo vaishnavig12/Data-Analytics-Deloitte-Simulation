@@ -83,8 +83,8 @@ Deloitte's Forensic Tech team analyzed employee compensation data and generated 
 ---
 
 ## 🔗 Connect with Me
-- **LinkedIn:** [linkedin.com/in/vaishnavi-garule](https://www.linkedin.com/in/vaishnavi-garule)
-- **Email:** [your-email@gmail.com](mailto:your-email@gmail.com)
+- **LinkedIn:** https://www.linkedin.com/in/vaishnavi-garule-354894328
+- **Email:** [vaishnavigarule123@gmai.com
 
 ---
 
